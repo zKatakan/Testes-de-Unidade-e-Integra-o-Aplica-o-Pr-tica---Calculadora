@@ -1,11 +1,10 @@
 
-# 📦 Projeto Calculadora – Atividade de Testes de Software
+# Projeto Calculadora – Atividade de Testes de Software
 
 Este repositório contém a implementação de uma **calculadora simples em Python** e o conjunto de **testes de unidade e integração**, conforme a atividade proposta no PDF da disciplina de **Simulação e Teste de Software**.  
 
----
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 projeto_calculadora/
@@ -23,7 +22,7 @@ projeto_calculadora/
 
 ---
 
-## ⚙️ Funcionalidades da Calculadora
+## Funcionalidades da Calculadora
 
 - **Operações básicas:** soma, subtração, multiplicação, divisão (com tratamento de divisão por zero).  
 - **Potência.**  
@@ -36,7 +35,7 @@ projeto_calculadora/
 
 ---
 
-## 🧪 Testes Implementados
+## Testes Implementados
 
 ### Testes de Unidade – `tests/test_unidade.py`
 Foram implementadas todas as categorias (3.1 a 3.10), **cada uma com pelo menos um teste extra**:
@@ -59,39 +58,33 @@ Foram implementadas todas as categorias (3.1 a 3.10), **cada uma com pelo menos 
 
 ---
 
-## ▶️ Como Executar os Testes
+## Como Executar os Testes
 
-1. Criar ambiente virtual (opcional):
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate   # Linux/macOS
-   .venv\Scripts\Activate.ps1  # Windows
-   ```
 
-2. Instalar dependências:
+1. Instalar dependências:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Rodar todos os testes:
+2. Rodar todos os testes:
    ```bash
    python -m unittest discover tests -v
    ```
 
-4. Rodar teste específico:
+3. Rodar teste específico:
    ```bash
    python -m unittest tests.test_unidade.TestCalculadoraUnidade.test_entrada_saida_soma -v
    ```
 
 ---
 
-## 📊 Cobertura de Código
+## Cobertura de Código
 
 Rodar cobertura com `coverage`:
 ```bash
 coverage run -m unittest discover tests
 coverage report
-coverage html  # gera relatório em htmlcov/
+coverage html  
 ```
 
 ### Resultado obtido (execução local já feita):
@@ -99,11 +92,11 @@ coverage html  # gera relatório em htmlcov/
 - **Falhas/Erros:** 0  
 - **Cobertura aproximada:** 77,08% (`src/calculadora.py`)  
 
-> Observação: o valor oficial deve ser coletado no seu ambiente com `coverage report`.  
+> Obs: o valor oficial deve ser coletado no seu ambiente com `coverage report`.  
 
 ---
 
-## 📝 Relatório de Entrega
+## Relatório de Entrega
 
 ### Resultado da Execução
 - 24 testes rodados, 0 falhas, 0 erros.  
@@ -115,14 +108,12 @@ coverage html  # gera relatório em htmlcov/
 - **Qualidade:** Código limpo, reutilização de método `_valida_num` para consistência.  
 - **Análise:** Cobertura >70%, com possibilidade de ampliar para >90% adicionando cenários de borda (ex.: expoente 0, divisão com floats negativos).  
 
-### Conclusão
-- O projeto está **pronto para entrega**, com código, testes, README e relatório.  
+### Conclusão  
 - Os testes garantem confiabilidade e validam tanto casos comuns quanto de borda.  
-- A estrutura está adequada para uso em repositório GitHub.  
 
 ---
 
-⚡️ **Lições aprendidas:**  
+**Lições aprendidas:**  
 - Testes de unidade garantem robustez isolada.  
 - Testes de integração validam consistência em cadeia.  
 - Mensagens de erro claras melhoram a usabilidade.  
